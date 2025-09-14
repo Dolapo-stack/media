@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media</title>
+  </head>
+  <body>
+    <h1>Welcome Back!</h1>
+    <h2>Here's a great video from YouTube!</h2>
+    <iframe
+      width="300"
+      height="200"
+      src="https://www.youtube.com/embed/9W-ePo0KXc4"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    >
+    </iframe>
+
+    <h2>Here is some music from Spotify</h2>
+    <iframe
+      data-testid="embed-iframe"
+      style="border-radius: 2px"
+      src="https://open.spotify.com/embed/track/5FwbbVzIYpNIumyCTjSt0u?utm_source=generator&theme=0"
+      width="25%"
+      height="150"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy"
+    ></iframe>
+    <form action="">
+      <label for="mailing_list_form"
+        >Want to stay informed? Put your info here!</label
+      ><br />
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" />
+      <button>Join Our Mailing List!</button>
+    </form>
+  </body>
+</html>
